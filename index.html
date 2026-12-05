@@ -228,7 +228,7 @@
     <div class="code-row">
       <div>
         <span class="code-label">Twój kod</span>
-        <span class="code" id="code">VARSOVIA30</span>
+        <span class="code" id="code">BESTIE</span>
       </div>
       <button class="copy" id="copy" type="button">Kopiuj kod</button>
     </div>
@@ -236,13 +236,13 @@
   </section>
 
   <div class="actions">
-    <a class="btn btn-main" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF?coupon=VARSOVIA30">Zapisz się z rabatem −30%</a>
+    <a class="btn btn-main" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF?coupon=BESTIE">Zapisz się z rabatem −30%</a>
   </div>
 
   <h2>Jak wykorzystać kod</h2>
   <ol class="steps">
     <li><span>Kliknij „Zapisz się z rabatem −30%” i wybierz wydarzenie z naszego kalendarza na Lumie.</span></li>
-    <li><span>Przy płatności kliknij „Dodaj kupon” i wpisz kod <b>VARSOVIA30</b>. Cena biletu spadnie o 30%.</span></li>
+    <li><span>Przy płatności kliknij „Dodaj kupon” i wpisz kod <b>BESTIE</b>. Cena biletu spadnie o 30%.</span></li>
     <li><span>Po zapisie dostaniesz maila z potwierdzeniem i zaproszeniem do kalendarza. Do zobaczenia!</span></li>
   </ol>
 
@@ -260,12 +260,12 @@
   (function(){
     var btn = document.getElementById('copy');
     var status = document.getElementById('copy-status');
-    var code = 'VARSOVIA30';
+    var code = 'BESTIE';
     var original = status.textContent;
     function done(ok){
       btn.textContent = ok ? 'Skopiowano' : 'Zaznaczono';
       btn.classList.toggle('done', ok);
-      status.textContent = ok ? 'Kod VARSOVIA30 jest w schowku. Wklej go przy zapisie w Lumie.' : 'Kod jest zaznaczony, skopiuj go przytrzymując palec.';
+      status.textContent = ok ? 'Kod BESTIE jest w schowku. Wklej go przy zapisie w Lumie.' : 'Kod jest zaznaczony, skopiuj go przytrzymując palec.';
       setTimeout(function(){ btn.textContent = 'Kopiuj kod'; btn.classList.remove('done'); status.textContent = original; }, 3500);
     }
     function selectCode(){
